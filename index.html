@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pet Adopt</title>
+</head>
+<body>
+    <header>
+        <img src="assets/logo.png" alt="Logo do Pet Adopt">
+        <button class="btnAdote">Adote</button>
+    </header>
+
+    <main>
+        <section class="banner">
+
+            <article>
+                <div class="infoPet">
+
+                    <h1 id="nomeDoPet"> Scooby </h1>
+                    <p id="descricao">Scooby é um cão leal e protetor. Ama crianças e é muito obediente. Precisa de
+                        espaço para correr
+                        e brincar. Ideal para famílias ativas.</p>
+                </div>
+
+                <img id="fotoGrande" src="assets/scooby.png" alt="Foto do pet para adoção">
+
+            </article>
+
+            <section class="galeria">
+
+                <div class="pet">
+                    <img class="imgPet" src="assets/scooby.png" alt="">
+                    <h2 class="nome">Scooby </h2>
+                    <p class="descricao">Scooby é um cão leal e protetor. Ama crianças e é muito obediente. Precisa de
+                        espaço para correr e brincar. Ideal para famílias ativas.</p>
+                </div>
+
+
+                <div class="pet">
+                    <img class="imgPet" src="assets/pantera.png" alt="">
+                    <h2 class="nome">Pantera </h2>
+                    <p class="descricao"> Pantera é uma gatinha carinhosa e brincalhona. Ela adora carinho e é muito
+                        sociável com outros gatos. Procura uma família que lhe dê muito amor e atenção.</p>
+                </div>
+
+
+                <div class="pet">
+                    <img class="imgPet" src="assets/thor.png"  alt="">
+                    <h2 class="nome">Thor </h2>
+                    <p class="descricao">Thor é um cão cheio de energia e lealdade. Adora brincar e estar perto da
+                        família, sempre demonstrando carinho e proteção. Procura um lar onde possa receber amor e ter
+                        bastante espaço para gastar sua energia.</p>
+                </div>
+
+
+                <div class="pet">
+                    <img class="imgPet" src="assets/garfield.png" alt="">
+                    <h2 class="nome">Garfield </h2>
+                    <p class="descricao"> Garfield é um gato independente mas carinhoso. Gosta de explorar e é muito
+                        curioso. Ideal para quem quer um companheiro aventureiro.</p>
+                </div>
+
+            </section>
+
+        </section>
+
+        <section class="Formulario">
+
+            <h2>Pronto para transforma uma vida?</h2>
+            <p>Junte-se a centenas de famílias que já encontraram seus melhores amigos através do PetAdopt.</p>
+
+            <form action="" class="Cadastro">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Escreva seu nome">
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" pattern="[0-9] {2}-[0-9]" placeholder="(xx) xxxxx-xxxx">
+
+                <label for="email">E-mail:</label>
+                <input type="text" id="email" name="email" placeholder="seuemail@exemplo.com">
+
+                <label for="cachorro">Cachorro</label>
+                <input type="radio" id="cachorro" name="animal" value="Cachorro">
+
+                <label for="gato">Gato</label>
+                <input type="radio" id="gato" name="animal" value="Gato">
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
